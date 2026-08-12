@@ -1,0 +1,383 @@
+{
+  "held_out_lineage": "Lung",
+  "n_test_cells": 123,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "rgcn_spearman_mean": 0.1661231151859412,
+  "rgcn_spearman_std": 0.0017135442565494395,
+  "flat_spearman_mean": 0.11564158417194843,
+  "flat_spearman_std": 0.0009395768627149828,
+  "wilcoxon_stat": 0.0,
+  "wilcoxon_p": 0.001953125,
+  "rows": [
+    {
+      "seed": 0,
+      "rgcn": {
+        "spearman_all": 0.16786670248139549,
+        "mse_all": 0.15908598899841309,
+        "spearman_isolated": 0.07546075711427948,
+        "mse_isolated": 0.08041876554489136,
+        "spearman_connected": 0.1582867182951531,
+        "mse_connected": 0.23504415154457092,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "flat": {
+        "spearman_all": 0.11545148331541343,
+        "mse_all": 0.16426688432693481,
+        "spearman_isolated": 0.07592066545681193,
+        "mse_isolated": 0.08405701071023941,
+        "spearman_connected": 0.13871098748124205,
+        "mse_connected": 0.24171477556228638,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "sizes": {
+        "rgcn_params": 1223,
+        "flat_params": 1222,
+        "flat_width": 33,
+        "rgcn_layers": 1,
+        "flat_layers": 2
+      },
+      "seed_sec": 1149.6
+    },
+    {
+      "seed": 1,
+      "rgcn": {
+        "spearman_all": 0.16729276371270912,
+        "mse_all": 0.15930980443954468,
+        "spearman_isolated": 0.0759487500310028,
+        "mse_isolated": 0.0803898349404335,
+        "spearman_connected": 0.1550412472155555,
+        "mse_connected": 0.23551224172115326,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "flat": {
+        "spearman_all": 0.11566439143933552,
+        "mse_all": 0.16416104137897491,
+        "spearman_isolated": 0.07605419776865698,
+        "mse_isolated": 0.08505388349294662,
+        "spearman_connected": 0.1386427867029711,
+        "mse_connected": 0.24054427444934845,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "sizes": {
+        "rgcn_params": 1223,
+        "flat_params": 1222,
+        "flat_width": 33,
+        "rgcn_layers": 1,
+        "flat_layers": 2
+      },
+      "seed_sec": 1132.0
+    },
+    {
+      "seed": 2,
+      "rgcn": {
+        "spearman_all": 0.1687886718187692,
+        "mse_all": 0.15912149846553802,
+        "spearman_isolated": 0.07581071034721072,
+        "mse_isolated": 0.08047230541706085,
+        "spearman_connected": 0.15939495009732257,
+        "mse_connected": 0.2350623905658722,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "flat": {
+        "spearman_all": 0.11328203569114374,
+        "mse_all": 0.16448649764060974,
+        "spearman_isolated": 0.07493363863257711,
+        "mse_isolated": 0.08400336652994156,
+        "spearman_connected": 0.1367559401425941,
+        "mse_connected": 0.24219848215579987,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "sizes": {
+        "rgcn_params": 1223,
+        "flat_params": 1222,
+        "flat_width": 33,
+        "rgcn_layers": 1,
+        "flat_layers": 2
+      },
+      "seed_sec": 1048.3
+    },
+    {
+      "seed": 3,
+      "rgcn": {
+        "spearman_all": 0.1654236521704702,
+        "mse_all": 0.15926426649093628,
+        "spearman_isolated": 0.07145975372068916,
+        "mse_isolated": 0.0807114690542221,
+        "spearman_connected": 0.15742068396124684,
+        "mse_connected": 0.23511217534542084,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "flat": {
+        "spearman_all": 0.11655023280863896,
+        "mse_all": 0.16416151821613312,
+        "spearman_isolated": 0.07681352035155953,
+        "mse_isolated": 0.08427858352661133,
+        "spearman_connected": 0.13992988699884876,
+        "mse_connected": 0.24129383265972137,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "sizes": {
+        "rgcn_params": 1223,
+        "flat_params": 1222,
+        "flat_width": 33,
+        "rgcn_layers": 1,
+        "flat_layers": 2
+      },
+      "seed_sec": 1210.1
+    },
+    {
+      "seed": 4,
+      "rgcn": {
+        "spearman_all": 0.1663482736481913,
+        "mse_all": 0.15911521017551422,
+        "spearman_isolated": 0.07574125762154038,
+        "mse_isolated": 0.08050031960010529,
+        "spearman_connected": 0.15518452397454804,
+        "mse_connected": 0.2350231409072876,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "flat": {
+        "spearman_all": 0.1162993355984469,
+        "mse_all": 0.16421100497245789,
+        "spearman_isolated": 0.07662350999927417,
+        "mse_isolated": 0.08403956145048141,
+        "spearman_connected": 0.13945414235840867,
+        "mse_connected": 0.2416217178106308,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "sizes": {
+        "rgcn_params": 1223,
+        "flat_params": 1222,
+        "flat_width": 33,
+        "rgcn_layers": 1,
+        "flat_layers": 2
+      },
+      "seed_sec": 1157.6
+    },
+    {
+      "seed": 5,
+      "rgcn": {
+        "spearman_all": 0.16353566931834893,
+        "mse_all": 0.16030867397785187,
+        "spearman_isolated": 0.07536905655394704,
+        "mse_isolated": 0.08071088790893555,
+        "spearman_connected": 0.14404641954095232,
+        "mse_connected": 0.23716546595096588,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "flat": {
+        "spearman_all": 0.11628455322200085,
+        "mse_all": 0.16415829956531525,
+        "spearman_isolated": 0.07687674873829153,
+        "mse_isolated": 0.08472952246665955,
+        "spearman_connected": 0.13981587987670263,
+        "mse_connected": 0.24085208773612976,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "sizes": {
+        "rgcn_params": 1223,
+        "flat_params": 1222,
+        "flat_width": 33,
+        "rgcn_layers": 1,
+        "flat_layers": 2
+      },
+      "seed_sec": 1162.6
+    },
+    {
+      "seed": 6,
+      "rgcn": {
+        "spearman_all": 0.16631323221115715,
+        "mse_all": 0.1597142368555069,
+        "spearman_isolated": 0.07424584566264467,
+        "mse_isolated": 0.08115487545728683,
+        "spearman_connected": 0.1561638443992729,
+        "mse_connected": 0.23556847870349884,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "flat": {
+        "spearman_all": 0.11484601810322424,
+        "mse_all": 0.16428057849407196,
+        "spearman_isolated": 0.07516338578350247,
+        "mse_isolated": 0.08430740237236023,
+        "spearman_connected": 0.13767702346558983,
+        "mse_connected": 0.24149999022483826,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "sizes": {
+        "rgcn_params": 1223,
+        "flat_params": 1222,
+        "flat_width": 33,
+        "rgcn_layers": 1,
+        "flat_layers": 2
+      },
+      "seed_sec": 1105.9
+    },
+    {
+      "seed": 7,
+      "rgcn": {
+        "spearman_all": 0.16290169971057766,
+        "mse_all": 0.15977345407009125,
+        "spearman_isolated": 0.07600298213524134,
+        "mse_isolated": 0.0808461457490921,
+        "spearman_connected": 0.14983894561860234,
+        "mse_connected": 0.23598305881023407,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "flat": {
+        "spearman_all": 0.11658897631623763,
+        "mse_all": 0.16416026651859283,
+        "spearman_isolated": 0.07595907263259671,
+        "mse_isolated": 0.08470308035612106,
+        "spearman_connected": 0.1403276668228216,
+        "mse_connected": 0.24088169634342194,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "sizes": {
+        "rgcn_params": 1223,
+        "flat_params": 1222,
+        "flat_width": 33,
+        "rgcn_layers": 1,
+        "flat_layers": 2
+      },
+      "seed_sec": 1160.7
+    },
+    {
+      "seed": 8,
+      "rgcn": {
+        "spearman_all": 0.16619550065928135,
+        "mse_all": 0.15940625965595245,
+        "spearman_isolated": 0.07250232140116285,
+        "mse_isolated": 0.08095282316207886,
+        "spearman_connected": 0.1584713941427031,
+        "mse_connected": 0.23515836894512177,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "flat": {
+        "spearman_all": 0.11578778780026203,
+        "mse_all": 0.16421900689601898,
+        "spearman_isolated": 0.07624432883774696,
+        "mse_isolated": 0.0842042863368988,
+        "spearman_connected": 0.13944354174656604,
+        "mse_connected": 0.24147872626781464,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "sizes": {
+        "rgcn_params": 1223,
+        "flat_params": 1222,
+        "flat_width": 33,
+        "rgcn_layers": 1,
+        "flat_layers": 2
+      },
+      "seed_sec": 1148.2
+    },
+    {
+      "seed": 9,
+      "rgcn": {
+        "spearman_all": 0.16656498612851173,
+        "mse_all": 0.15969279408454895,
+        "spearman_isolated": 0.07465107306600202,
+        "mse_isolated": 0.08113963156938553,
+        "spearman_connected": 0.1564010727493542,
+        "mse_connected": 0.23554103076457977,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "flat": {
+        "spearman_all": 0.11566102742478114,
+        "mse_all": 0.1641567051410675,
+        "spearman_isolated": 0.07611819025189569,
+        "mse_isolated": 0.08420021086931229,
+        "spearman_connected": 0.13928830721458407,
+        "mse_connected": 0.24135984480381012,
+        "n_isolated": 8774,
+        "n_connected": 9070
+      },
+      "sizes": {
+        "rgcn_params": 1223,
+        "flat_params": 1222,
+        "flat_width": 33,
+        "rgcn_layers": 1,
+        "flat_layers": 2
+      },
+      "seed_sec": 1159.3
+    }
+  ],
+  "release": "DepMap 24Q4 Public",
+  "n_nodes": 17844,
+  "n_cells": 1103,
+  "n_connected": 9070,
+  "n_isolated": 8774,
+  "edges_per_relation": [
+    11164,
+    129148,
+    1103224
+  ],
+  "cap": 100,
+  "relations": 3,
+  "rgcn_layers": 1,
+  "epochs": 30,
+  "largest_lineages": [
+    [
+      "Lung",
+      123
+    ],
+    [
+      "Lymphoid",
+      91
+    ],
+    [
+      "CNS/Brain",
+      82
+    ],
+    [
+      "Skin",
+      73
+    ],
+    [
+      "Esophagus/Stomach",
+      62
+    ],
+    [
+      "Head and Neck",
+      61
+    ],
+    [
+      "Bowel",
+      59
+    ],
+    [
+      "Ovary/Fallopian Tube",
+      56
+    ]
+  ],
+  "runtime_sec": 11437.3
+}

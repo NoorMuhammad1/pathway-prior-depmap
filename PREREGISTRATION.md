@@ -17,11 +17,14 @@ but no graph?
 ## Data
 
 - Dependencies. DepMap CRISPRGeneEffect matrix (gene effect per cell line and
-  gene), current public release. More negative means stronger dependency.
+  gene), DepMap 24Q4 Public release. More negative means stronger dependency.
+- Features. DepMap OmicsExpressionProteinCodingGenesTPMLogp1 matrix, same
+  release, log2 TPM + 1 expression attached to gene nodes.
 - Lineage labels. DepMap Model.csv, OncotreeLineage field.
-- Pathway graph. Reactome human pathways, current release, restricted to
-  protein-coding genes present in the graph. Edges are pathway co-membership
-  with a coarse relation type in this pilot, standing in for the reaction-role
+- Pathway graph. Reactome human pathways (current release, downloaded
+  2026-08-12), restricted to protein-coding genes present in the graph. Edges
+  are pathway co-membership with a coarse relation type in this pilot,
+  banded into three by shared-pathway size, standing in for the reaction-role
   typed edges that the SBGN-PD BioCypher adapter emits.
 
 ## Models

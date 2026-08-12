@@ -47,7 +47,9 @@ states more accurately than the parameter-matched baseline.
    win cannot be explained by extra capacity alone.
 
 4. Transfer test. Hold out an entire lineage as the out-of-distribution test
-   set. Train on the rest. Score under the preregistered protocol.
+   set. Train on the rest. Score under the preregistered protocol. The data
+   is the DepMap 24Q4 Public release, expression as node features and Chronos
+   gene effect as the target.
 
 ## Expected outcomes
 
