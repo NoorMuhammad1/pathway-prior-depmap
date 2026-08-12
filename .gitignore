@@ -1,4 +1,5 @@
 data/depmap/
+data/cache/
 data/NCBI2Reactome_All_Levels.txt
 data/gene_with_protein_product.txt
 data/reactome_human_gene_pathway.csv
